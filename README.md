@@ -1,88 +1,65 @@
-<!-- Profile README for https://github.com/soleanos -->
+<!-- Profile README • github.com/soleanos • Anthony -->
 <div align="center">
-  <img src="./assets/hero.svg" alt="Anthony — Lead Developer, Java, Angular and Agentic AI" width="100%" />
+  <img src="./assets/hero-animated.gif" alt="Anthony — Lead Developer, Java, Spring Boot, Angular and Agentic AI. Animated AI orchestration topology." width="100%" />
 </div>
 
-<br/>
+<br>
 
 <div align="center">
-  <strong>From enterprise-grade applications to AI-native software.</strong><br/>
-  I bridge robust software engineering with the next generation of intelligent systems.
+  <h3>From enterprise-scale software to AI-native engineering.</h3>
+  <p><strong>10+ years delivering complex systems.</strong> Now bringing that engineering discipline to agents, MCP, frontier models and AI-first workflows.</p>
 </div>
 
-<br/>
+<br>
 
 ### `> whoami`
 
-I'm **Anthony**, a **Lead Developer with 10+ years of experience** designing, building and evolving complex **Java / Angular** applications.
+I'm **Anthony**, a **Lead Developer with more than a decade of experience** delivering large, business-critical applications for major enterprise clients.
 
-My current playground is at the intersection of **AI agents, Model Context Protocol (MCP), orchestration and developer tooling**. I like architectures that stay understandable, scalable and useful — even when intelligence becomes part of the stack.
+My foundations are **Java, Spring Boot and Angular** — I've worked with Angular **since AngularJS**. Beyond writing code, I care about architecture, quality, difficult technical decisions and helping teams deliver complex software reliably.
 
-<img src="./assets/focus.svg" alt="Engineering at scale, agentic platforms, and MCP ecosystem" width="100%" />
+Today, I'm equally hands-on with **agentic AI**, exploring how capable models, connected tools and new team practices can reshape the way we design and ship software.
 
-<br/>
+<br>
 
-### `> selected_work` 
+### `> engineering_impact`
 
-A few public experiments from a much broader engineering journey. **Experiments are experiments** — my enterprise work is not represented by these repositories.
+<img src="./assets/focus.svg" alt="Anthony's strengths: enterprise delivery, agentic engineering, AI training and blockchain smart contracts." width="100%" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/soleanos/mcp-server"><img src="./assets/project-mcp.svg" alt="MCP Server" width="100%" /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/soleanos/fuzora"><img src="./assets/project-fuzora.svg" alt="Fuzora" width="100%" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/soleanos/grand-line-market"><img src="./assets/project-market.svg" alt="Grand Line Market" width="100%" /></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/soleanos/storym"><img src="./assets/project-storym.svg" alt="Storym" width="100%" /></a>
-</td>
-</tr>
-</table>
+<br>
 
-<br/>
+### `> ai_native_development`
 
-### `> toolbox`
+I have worked in **tiny, AI-intensive teams** where the development workflow is built around powerful models, including **Claude Opus**. This means more than code completion: using AI across analysis, specification, implementation, review and iteration, with engineers remaining accountable for the result.
 
-<img src="./assets/stack.svg" alt="Java, Spring Boot, Angular, TypeScript, PostgreSQL, AI, MCP and developer tooling" width="100%" />
-
-<br/>
-
-### `> currently_exploring`
-
-```text
-user intent
-    │
-    ▼
-agent orchestrator ─── LLM reasoning / planning
-    │
-    ├── MCP servers ── tools, context, actions
-    ├── APIs & data ─── grounded business capabilities
-    └── Java services + Angular interfaces
-               │
-               ▼
-       reliable AI-native products
-```
-
-**What interests me most:** connecting agents to real systems, defining reliable tool boundaries, and making AI features maintainable within existing software architectures.
-
-<br/>
+I have practiced **Spec-Driven Development (SDD)** extensively: clarify intent first, make architecture and acceptance criteria explicit, then use AI to accelerate implementation without compromising review or validation.
 
 <div align="center">
-  <a href="https://github.com/soleanos?tab=repositories"><b>Explore my repositories</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/soleanos?tab=overview"><b>GitHub profile</b></a>
+  <img src="./assets/sdd-loop.gif" alt="Animated Spec-Driven Development loop: Specify, Plan, Implement, Review, Validate." width="100%" />
 </div>
 
-<br/>
+**Areas I'm particularly invested in:** agent orchestration, **Model Context Protocol (MCP)** servers, connecting LLMs to tools and enterprise systems, and building dependable AI-native platforms.
+
+<br>
+
+### `> sharing_the_knowledge`
+
+I've **delivered AI training sessions**, helping developers and teams understand the tools, techniques and trade-offs of AI-assisted software engineering. I enjoy turning fast-moving technical ideas into practices other engineers can actually use.
+
+<br>
+
+### `> beyond_traditional_software`
+
+My background also includes **blockchain development**: **building smart contracts** and contributing to projects using decentralized technology. It adds another perspective to my approach to protocols, system boundaries and software architecture.
+
+<br>
+
+### `> stack_and_practices`
+
+<img src="./assets/stack.svg" alt="Java, Spring Boot, Angular, TypeScript, SQL, agentic AI, MCP, Claude Opus, SDD and smart contracts." width="100%" />
+
+<br>
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Build systems. Connect intelligence." width="100%" />
+  <img src="./assets/footer.svg" alt="Engineer at scale. Build with AI. Deliver with intent." width="100%" />
 </div>
-
-<!-- Optional: add a LinkedIn, professional website or email link once you wish to share it. -->
