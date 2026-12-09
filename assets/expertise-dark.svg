@@ -154,7 +154,7 @@
     <text x="74" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#85BCE4">PROTOCOLES &amp; WEB3</text>
     <text x="24" y="76" class="sans" font-size="20" font-weight="750" letter-spacing="-0.3" fill="#E1F3FC">Blockchain &amp; Smart Contracts</text>
     <text x="24" y="104" class="sans" font-size="14" fill="#A1BCCD">Conception de smart contracts et projets décentralisés (Solidity).</text>
-    <text x="24" y="126" class="sans" font-size="14" fill="#A1BCCD">Une approche exigeante des invariants, protocoles et surfaces d’attaque.</text>
+    <text x="24" y="126" class="sans" font-size="14" fill="#A1BCCD">Architecture protocolaire, fiabilité et sécurité on-chain.</text>
     <!-- Animated interlocking blocks icon -->
     <g transform="translate(508, 22)" fill="none" stroke="#85BCE4" stroke-width="1.5" stroke-linejoin="round">
       <rect x="4" y="4" width="28" height="26" rx="5" fill="#102639" stroke="#638397"/>

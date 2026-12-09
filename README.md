@@ -10,7 +10,7 @@
 
 Je suis **Anthony**, **Lead Developer depuis plus de 10 ans** sur des applications métiers critiques pour de grands comptes. Mon socle technique repose sur **Java, Spring Boot et Angular** (pratiqué depuis AngularJS), avec une attention constante portée à l’architecture, à la lisibilité du code et aux arbitrages qui tiennent en production.
 
-Aujourd’hui, j’applique cette discipline à l’**ingénierie agentique** : travail en équipes réduites fortement augmentées par les modèles frontier (**Claude Opus**, **Gemini**), conception de **serveurs MCP**, pratique approfondie du **Spec-Driven Development (SDD)** et animation de **formations IA** pour accompagner les équipes tech. Mon parcours inclut également le développement **blockchain et smart contracts**, une école exigeante sur les invariants et la rigueur protocolaire.
+Aujourd’hui, j’applique cette discipline à l’**ingénierie agentique** : travail en équipes réduites fortement augmentées par les modèles frontier (**Claude Opus**, **Gemini**), conception de **serveurs MCP**, pratique approfondie du **Spec-Driven Development (SDD)** et animation de **formations IA** pour accompagner les équipes tech. Mon parcours inclut également le développement **blockchain et smart contracts** (Solidity) sur des projets décentralisés.
 
 > **EN · Quick overview**
 > **Lead Software Engineer (10+ yrs)** grounded in enterprise **Java / Spring Boot** and **Angular** systems, now bringing production engineering rigor to **agentic AI, MCP servers, and Spec-Driven Development**. I also lead hands-on AI engineering trainings for dev teams and build open-source architecture and developer tools showcased below.
