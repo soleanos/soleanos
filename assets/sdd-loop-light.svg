@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Boucle Spec-Driven Development et Agents IA : Spécifier, Architecturer, Implémenter avec Agents et MCP, Contre-auditer, Livrer, puis itérer">
+  <defs>
+    <pattern id="sdd-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#B8CEDD" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+    .node-glow {
+      opacity: 0;
+      animation: stagePulse 5.5s cubic-bezier(.22,1,.36,1) infinite;
+    }
+    .node-dot {
+      opacity: 0.35;
+      animation: dotPulse 5.5s cubic-bezier(.22,1,.36,1) infinite;
+    }
+    .forward-stream {
+      stroke-dasharray: 28 960;
+      stroke-dashoffset: 988;
+      animation: forwardFlow 5.5s linear infinite;
+    }
+    .feedback-stream {
+      stroke-dasharray: 18 1100;
+      stroke-dashoffset: 0;
+      animation: backFlow 5.5s linear infinite;
+    }
+    @keyframes stagePulse {
+      0%, 100% { opacity: 0; }
+      8%, 18% { opacity: 0.9; }
+      28% { opacity: 0; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.3; }
+      12% { opacity: 1; }
+      26% { opacity: 0.3; }
+    }
+    @keyframes forwardFlow {
+      0% { stroke-dashoffset: 988; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes backFlow {
+      0% { stroke-dashoffset: 0; opacity: 0; }
+      72% { opacity: 0; }
+      78% { opacity: 0.95; }
+      96% { opacity: 0.85; }
+      100% { stroke-dashoffset: -1118; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .node-glow, .node-dot, .forward-stream, .feedback-stream { animation: none !important; }
+      .node-glow, .forward-stream, .feedback-stream { opacity: 0; }
+      .node-dot { opacity: 0.8; }
+    }
+  </style>
+
+  <!-- Outer ADS Diagram Frame -->
+  <rect x="2" y="2" width="1196" height="242" rx="14" fill="#F8FBFF" stroke="#B8CEDD" stroke-width="1.2"/>
+  <rect x="2" y="44" width="1196" height="200" rx="14" fill="url(#sdd-grid-light)" opacity="0.65"/>
+
+  <!-- Diagram Header Bar -->
+  <path d="M 16 2 H 1184 A 14 14 0 0 1 1198 16 V 44 H 2 V 16 A 14 14 0 0 1 16 2 Z" fill="#E8F1F8"/>
+  <line x1="2" y1="44" x2="1198" y2="44" stroke="#B8CEDD" stroke-width="1.1"/>
+  <circle cx="24" cy="23" r="4" fill="#006E82"/>
+  <text x="38" y="27" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.7" fill="#153047">WORKFLOW D’INGÉNIERIE / SPEC-DRIVEN DEVELOPMENT × AGENTS</text>
+  <text x="1174" y="27" class="mono" font-size="11" font-weight="600" text-anchor="end" letter-spacing="0.6" fill="#526D80">FIG. 02 · SDD LOOP</text>
+
+  <!-- Subtle animated forward rail behind nodes -->
+  <path class="forward-stream" d="M 134 122 H 1062" fill="none" stroke="#006E82" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Connector arrows -->
+  
+    <line x1="234" y1="122" x2="262" y2="122" stroke="#7998AD" stroke-width="1.5"/>
+    <path d="M 259 117 L 266 122 L 259 127" fill="none" stroke="#006E82" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="466" y1="122" x2="494" y2="122" stroke="#7998AD" stroke-width="1.5"/>
+    <path d="M 491 117 L 498 122 L 491 127" fill="none" stroke="#006E82" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="698" y1="122" x2="726" y2="122" stroke="#7998AD" stroke-width="1.5"/>
+    <path d="M 723 117 L 730 122 L 723 127" fill="none" stroke="#006E82" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="930" y1="122" x2="958" y2="122" stroke="#7998AD" stroke-width="1.5"/>
+    <path d="M 955 117 L 962 122 L 955 127" fill="none" stroke="#006E82" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 5 Stages -->
+  
+    <g transform="translate(36, 76)">
+      <rect width="196" height="92" rx="11" fill="#F8FBFF" stroke="#B8CEDD" stroke-width="1.3"/>
+      <rect class="node-glow" style="animation-delay:0.0s" width="196" height="92" rx="11" fill="none" stroke="#006E82" stroke-width="2"/>
+      <rect x="14" y="14" width="30" height="20" rx="5" fill="#E8F1F8"/>
+      <text x="29" y="28" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#006E82">01</text>
+      <circle class="node-dot" style="animation-delay:0.0s" cx="178" cy="24" r="3.5" fill="#006E82"/>
+      <text x="14" y="57" class="sans" font-size="16" font-weight="750" fill="#153047">Spécifier</text>
+      <text x="14" y="77" class="mono" font-size="11" fill="#456276">Intention &amp; critères</text>
+    </g>
+    <g transform="translate(268, 76)">
+      <rect width="196" height="92" rx="11" fill="#F8FBFF" stroke="#B8CEDD" stroke-width="1.3"/>
+      <rect class="node-glow" style="animation-delay:1.1s" width="196" height="92" rx="11" fill="none" stroke="#006E82" stroke-width="2"/>
+      <rect x="14" y="14" width="30" height="20" rx="5" fill="#E8F1F8"/>
+      <text x="29" y="28" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#006E82">02</text>
+      <circle class="node-dot" style="animation-delay:1.1s" cx="178" cy="24" r="3.5" fill="#006E82"/>
+      <text x="14" y="57" class="sans" font-size="16" font-weight="750" fill="#153047">Architecturer</text>
+      <text x="14" y="77" class="mono" font-size="11" fill="#456276">Contrats &amp; frontières</text>
+    </g>
+    <g transform="translate(500, 76)">
+      <rect width="196" height="92" rx="11" fill="#D9EBF1" stroke="#006E82" stroke-width="1.3"/>
+      <rect class="node-glow" style="animation-delay:2.2s" width="196" height="92" rx="11" fill="none" stroke="#006E82" stroke-width="2"/>
+      <rect x="14" y="14" width="30" height="20" rx="5" fill="#006E82"/>
+      <text x="29" y="28" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">03</text>
+      <circle class="node-dot" style="animation-delay:2.2s" cx="178" cy="24" r="3.5" fill="#006E82"/>
+      <text x="14" y="57" class="sans" font-size="16" font-weight="750" fill="#153047">Implémenter</text>
+      <text x="14" y="77" class="mono" font-size="11" fill="#456276">Agents, MCP &amp; LLM</text>
+    </g>
+    <g transform="translate(732, 76)">
+      <rect width="196" height="92" rx="11" fill="#F8FBFF" stroke="#B8CEDD" stroke-width="1.3"/>
+      <rect class="node-glow" style="animation-delay:3.3s" width="196" height="92" rx="11" fill="none" stroke="#006E82" stroke-width="2"/>
+      <rect x="14" y="14" width="30" height="20" rx="5" fill="#E8F1F8"/>
+      <text x="29" y="28" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#006E82">04</text>
+      <circle class="node-dot" style="animation-delay:3.3s" cx="178" cy="24" r="3.5" fill="#006E82"/>
+      <text x="14" y="57" class="sans" font-size="16" font-weight="750" fill="#153047">Contre-auditer</text>
+      <text x="14" y="77" class="mono" font-size="11" fill="#456276">Revue, sécu &amp; tests</text>
+    </g>
+    <g transform="translate(964, 76)">
+      <rect width="196" height="92" rx="11" fill="#F8FBFF" stroke="#B8CEDD" stroke-width="1.3"/>
+      <rect class="node-glow" style="animation-delay:4.4s" width="196" height="92" rx="11" fill="none" stroke="#006E82" stroke-width="2"/>
+      <rect x="14" y="14" width="30" height="20" rx="5" fill="#E8F1F8"/>
+      <text x="29" y="28" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#006E82">05</text>
+      <circle class="node-dot" style="animation-delay:4.4s" cx="178" cy="24" r="3.5" fill="#006E82"/>
+      <text x="14" y="57" class="sans" font-size="16" font-weight="750" fill="#153047">Livrer</text>
+      <text x="14" y="77" class="mono" font-size="11" fill="#456276">CI/CD &amp; preuves</text>
+    </g>
+
+  <!-- Feedback Loop Arc -->
+  <path d="M 1062 168 V 202 Q 1062 214 1050 214 H 146 Q 134 214 134 202 V 175" fill="none" stroke="#7998AD" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <path class="feedback-stream" d="M 1062 168 V 202 Q 1062 214 1050 214 H 146 Q 134 214 134 175" fill="none" stroke="#126345" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 129 179 L 134 171 L 139 179" fill="none" stroke="#006E82" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Feedback Label Pill -->
+  <rect x="448" y="201" width="304" height="24" rx="12" fill="#E8F1F8" stroke="#B8CEDD" stroke-width="1"/>
+  <text x="600" y="216.5" class="mono" font-size="10.5" font-weight="600" text-anchor="middle" letter-spacing="0.7" fill="#456276">RETOUR PRODUCTION · ITÉRATION CONTINUE</text>
+</svg>
