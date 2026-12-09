@@ -102,7 +102,7 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>Learning Arena</strong> — Plateforme de formation interactive boostée à l’IA et à la gamification : parcours générés sur mesure (Java, Spring Batch, Tech Lead), leçons illustrées, quiz, mini-jeux et PWA hors-ligne (<strong>Next.js 16</strong>, <strong>Fastify 5</strong>, TypeScript strict, OpenAPI 3.1).
+      <strong>Learning Arena</strong> — Plateforme de formation interactive boostée à l’IA et à la gamification : parcours générés sur mesure (Java 21, Spring Batch, Code Review), leçons illustrées, quiz, mini-jeux et PWA hors-ligne (<strong>Next.js 16</strong>, <strong>Fastify 5</strong>, TypeScript strict, OpenAPI 3.1).
       <br />
       <a href="https://soleanos.github.io/learning-arena/"><strong>Essayer Arena Pocket ↗</strong></a> · <a href="https://github.com/soleanos/learning-arena">Code source</a>
     </td>
