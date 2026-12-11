@@ -4,16 +4,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.webp" />
-    <img src="./assets/hero-light.webp" alt="Anthony (@soleanos) — Lead Software Engineer : Java, Spring Boot, Angular et Ingénierie Agentique" width="100%" />
+    <img src="./assets/hero-light.webp" alt="Anthony (@soleanos) — Lead Software Engineer : Java, Spring Boot, Angular et IA" width="100%" />
   </picture>
 </p>
 
-Je suis **Anthony**, **Lead Developer avec une 10 aine d'années d'experience** sur des applications métiers critiques pour de grands comptes. Mon socle technique repose sur **Java, Spring Boot et Angular** (pratiqué depuis AngularJS), avec une attention constante portée à l’architecture, à la lisibilité du code et aux arbitrages qui tiennent en production.
+Je suis **Anthony**, **Lead Developer depuis plus de 10 ans** sur des applications métiers pour de grands comptes. Mon cœur de métier, c’est **Java, Spring Boot et Angular** (que j’utilise depuis AngularJS), avec un vrai goût pour le code propre, les architectures simples et ce qui tient en production.
 
-Aujourd’hui, j’applique cette discipline à l’**ingénierie agentique** : travail en équipes réduites fortement augmentées par les modèles frontier (**Claude Opus**, **Gemini**), conception de **serveurs MCP**, pratique approfondie du **Spec-Driven Development (SDD)** et animation de **formations IA** pour accompagner les équipes tech. Mon parcours inclut également le développement **blockchain et smart contracts** (Solidity) sur des projets décentralisés.
+Aujourd’hui, j’utilise aussi l’**IA au quotidien** pour construire et livrer plus vite en petite équipe : agents autonomes, **serveurs MCP**, **Spec-Driven Development** (avec Claude Opus et Gemini) et **formations** auprès d’autres développeurs. J’ai aussi touché à la **blockchain et aux smart contracts** en Solidity.
 
-> **EN · Quick overview**
-> **Lead Software Engineer (10+ yrs)** grounded in enterprise **Java / Spring Boot** and **Angular** systems, now bringing production engineering rigor to **agentic AI, MCP servers, and Spec-Driven Development**. I also lead hands-on AI engineering trainings for dev teams and build open-source architecture and developer tools showcased below.
+> **EN · In short**
+> **Lead Developer (10+ yrs)** focused on **Java / Spring Boot** and **Angular**. Today I combine that background with **AI agents, MCP servers, and Spec-Driven Development** to ship reliable software faster, train dev teams on AI workflows, and build the open-source tools below.
 
 <p align="center">
   <picture>
@@ -41,9 +41,9 @@ Aujourd’hui, j’applique cette discipline à l’**ingénierie agentique** : 
   </picture>
 </p>
 
-### `02` · Méthode : Spec-Driven Development × Agents
+### `02` · Ma façon de bosser avec l’IA
 
-Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD**, l’intention, les frontières d’architecture et les critères d’acceptation sont posés explicitement *avant* de déléguer l’implémentation aux agents et aux outils connectés — l’ingénieur reste comptable de la revue, de la sécurité et du comportement en production.
+Utiliser l’IA en prod, ce n’est pas juste accepter de l’autocomplétion. Avec le **Spec-Driven Development**, on pose d’abord clairement ce qu’on veut construire, l’architecture et les tests attendus avant de laisser les agents coder. Ça va beaucoup plus vite, et on garde la main sur la revue, la sécurité et le résultat final.
 
 <p align="center">
   <picture>
@@ -74,7 +74,7 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>Engineering Atlas</strong> — Référentiel condensé du Software Engineer &amp; Tech Lead : 22 règles d’or, 23 guides (CS, architecture hexagonale, Java/Spring, Angular, DevSecOps, SRE, IA agentique), 24 schémas SVG sur-mesure, recherche locale <code>Ctrl+K</code> et CSP stricte.
+      <strong>Engineering Atlas</strong> — Toutes mes notes de dev et de Tech Lead réunies au même endroit : 22 règles clés, 23 guides illustrés (archi, Java/Spring, Angular, sécu, SRE, IA), recherche rapide <code>Ctrl+K</code> et zéro serveur.
       <br />
       <a href="https://soleanos.github.io/engineering-atlas/"><strong>Ouvrir le site ↗</strong></a> · <a href="https://github.com/soleanos/engineering-atlas">Code source</a>
     </td>
@@ -87,9 +87,37 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>PR Sentinel</strong> — Agent autonome de revue de code basé sur <strong>Google ADK &amp; Gemini</strong> (multi-LLM via LiteLLM, extensible MCP) : détection de secrets, scoring de risque, commentaires inline avec suggestions applicables en 1 clic et rapport sticky incrémental.
+      <strong>PR Sentinel</strong> — Un agent qui relit les Pull Requests tout seul (<strong>Google ADK &amp; Gemini</strong>, compatible MCP). Il repère les bugs, les failles de sécurité et les mots de passe oubliés dans le code, commente directement les bonnes lignes avec des corrections prêtes à appliquer et résume le tout sur la PR.
       <br />
       <a href="https://github.com/soleanos/pr-sentinel-demo/pull/1"><strong>Voir une revue réelle (PR #1) ↗</strong></a> · <a href="https://github.com/soleanos/pr-sentinel">Code source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://soleanos.github.io/engineering-lab/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/engineering-lab-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/engineering-lab-light.webp" />
+          <img src="./assets/projects/engineering-lab-light.webp" alt="Aperçu multi-écrans d'Engineering Lab" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong>Engineering Lab</strong> — Un site pour animer des dojos techniques en équipe : catalogue de katas, simulateur d’incidents, code <strong>Java 21</strong> prêt à télécharger pour les participants, et un espace animateur protégé avec chrono, rebondissements et corrigé.
+      <br />
+      <a href="https://soleanos.github.io/engineering-lab/"><strong>Ouvrir le lab ↗</strong></a> · <a href="https://github.com/soleanos/engineering-lab">Code source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://soleanos.github.io/vision/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/vision-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/vision-light.webp" />
+          <img src="./assets/projects/vision-light.webp" alt="Aperçu multi-écrans de Vision" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong>Vision</strong> — Ma veille quotidienne générée chaque matin par des agents <strong>Gemini</strong> sur GitHub Actions : actus IA, Java, archi, finance et sorties cinéma/culture en France, résumées simplement et sans serveur.
+      <br />
+      <a href="https://soleanos.github.io/vision/"><strong>Lire l’édition du jour ↗</strong></a> · <a href="https://github.com/soleanos/vision">Code source</a>
     </td>
   </tr>
   <tr>
@@ -102,7 +130,7 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>Learning Arena</strong> — Plateforme de formation interactive boostée à l’IA et à la gamification : parcours générés sur mesure (Java 21, Spring Batch, Code Review), leçons illustrées, quiz, mini-jeux et PWA hors-ligne (<strong>Next.js 16</strong>, <strong>Fastify 5</strong>, TypeScript strict, OpenAPI 3.1).
+      <strong>Learning Arena</strong> — Une plateforme pour apprendre n’importe quel sujet en s’amusant : parcours créés sur mesure par IA (Java 21, Spring Batch, Code Review…), leçons courtes, quiz, mini-jeux et mode hors-ligne (<strong>Next.js 16</strong>, <strong>Fastify 5</strong>).
       <br />
       <a href="https://soleanos.github.io/learning-arena/"><strong>Essayer Arena Pocket ↗</strong></a> · <a href="https://github.com/soleanos/learning-arena">Code source</a>
     </td>
@@ -115,7 +143,7 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>Interview Studio</strong> — Outil de conduite d’entretiens techniques : 226 questions, 7 exercices, niveaux Junior → Senior, chronomètre, grilles et exports. Chiffrement intégral <strong>Web Crypto</strong> côté build, zéro backend et zéro tracking.
+      <strong>Interview Studio</strong> — Mon outil pour mener des entretiens techniques sans rien oublier : 226 questions, 7 exercices, niveaux Junior à Senior, chronomètre et exports. Tout est chiffré côté navigateur, sans backend ni tracking.
       <br />
       <a href="https://soleanos.github.io/interview-studio/"><strong>Ouvrir le studio ↗</strong></a> · <a href="https://github.com/soleanos/interview-studio">Code source</a>
     </td>
@@ -130,7 +158,7 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>Parallel Times</strong> — Média de fiction prospective alimenté par pipeline agentique : un monde réel, deux futurs comparables et quatre horizons temporels (+1 à +60 ans). Build statique autonome sans dépendance npm.
+      <strong>Parallel Times</strong> — Un journal du futur alimenté par des agents IA : on part de l’actualité du jour pour explorer deux scénarios possibles de +1 à +60 ans et comparer ce qui change. Site statique sans dépendance npm.
       <br />
       <a href="https://soleanos.github.io/parallel-times/"><strong>Lire l’édition ↗</strong></a> · <a href="https://github.com/soleanos/parallel-times">Code source</a>
     </td>
@@ -143,7 +171,7 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
         </picture>
       </a>
       <br />
-      <strong>Anthony Design System (ADS)</strong> — Identité graphique unifiée de mes projets publics : tokens CSS/JSON clair &amp; bleu nuit, composants accessibles WCAG 2.2 AA, motion design maîtrisé et skill agentique dédié. <em>Appliqué sur cette page.</em>
+      <strong>Anthony Design System (ADS)</strong> — Le design system que j’utilise sur tous mes projets publics : palette clair et bleu nuit, composants accessibles, animations sobres et guide réutilisable. <em>C’est celui qui habille cette page.</em>
       <br />
       <a href="https://github.com/soleanos/anthony-design-system"><strong>Explorer ADS 1.0 ↗</strong></a> · <a href="https://github.com/soleanos/anthony-design-system/blob/main/CHARTE-GRAPHIQUE.md">Charte graphique</a>
     </td>
@@ -160,11 +188,11 @@ Utiliser l’IA en production ne se résume pas à l’autocomplétion. En **SDD
 
 ### `04` · Socles & Kits techniques
 
-| Dépôt | Ce qu’il résout | Stack / Repères |
+| Dépôt | À quoi ça sert | Stack |
 | :--- | :--- | :--- |
-| [**mcp-server**](https://github.com/soleanos/mcp-server) | Serveur **MCP** extensible exposant **33 outils & 4 prompts** pour GitHub, GitLab, Jira et SonarQube, avec OAuth 2.0 et proxy SSO. | `TypeScript` · `Hono` · `MCP SDK v2` |
-| [**tech-debt-agent-kit**](https://github.com/soleanos/tech-debt-agent-kit) | Kit multi-agents (Orchestrator, Security, Quality, Backend, Frontend, Reviewer, Estimator) d’audit de dette par preuves et chiffrage comparatif. | `Copilot Agents` · `Skills` · `Audit` |
-| [**java-spring-kafka-dev-kit**](https://github.com/soleanos/java-spring-kafka-dev-kit) · [**pom-parent**](https://github.com/soleanos/java-springboot-pom-parent) | Socles Java/Spring prêts à l’emploi : workspace **Java / Spring Boot / Kafka / PostgreSQL** piloté par **Mise**, et POM parent **Java 25 / Spring Boot 4**. | `Java 25` · `Spring Boot 4` · `Kafka` · `Mise` |
+| [**mcp-server**](https://github.com/soleanos/mcp-server) | Serveur **MCP** prêt à l’emploi avec **33 outils** pour brancher son assistant IA à GitHub, GitLab, Jira et SonarQube (avec OAuth 2.0 et proxy SSO). | `TypeScript` · `Hono` · `MCP SDK v2` |
+| [**tech-debt-agent-kit**](https://github.com/soleanos/tech-debt-agent-kit) | Plusieurs agents IA spécialisés (sécurité, qualité, back, front) pour auditer la dette technique d’un projet et chiffrer le plan de correction. | `Copilot Agents` · `Skills` · `Audit` |
+| [**java-spring-kafka-dev-kit**](https://github.com/soleanos/java-spring-kafka-dev-kit) · [**pom-parent**](https://github.com/soleanos/java-springboot-pom-parent) | Des bases Java/Spring prêtes à cloner : environnement local complet (**Java, Spring Boot, Kafka, PostgreSQL**) monté avec **Mise**, et un POM parent **Java 25 / Spring Boot 4**. | `Java 25` · `Spring Boot 4` · `Kafka` · `Mise` |
 
 <br />
 
